@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability (private reporting)
+    url: https://github.com/Omnix-hq/.github/blob/main/SECURITY.md
+    about: Find the correct private reporting route. Never post vulnerability details publicly.
+  - name: Product support and documentation
+    url: https://github.com/Omnix-hq/.github/blob/main/SUPPORT.md
+    about: Find the right product, documentation and support channel.
+  - name: Omux community Q&A
+    url: https://github.com/bibek200620/omux/discussions/14
+    about: Ask Omux usage questions in the existing project discussion.

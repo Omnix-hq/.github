@@ -1,0 +1,39 @@
+name: Feature request
+description: Propose a user-facing improvement or engineering workflow.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: Search existing requests first. Describe the problem before prescribing a solution. Do not share confidential workspace data.
+  - type: input
+    id: area
+    attributes:
+      label: Product and affected workflow
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or user need
+      description: What are you trying to accomplish, and what currently gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and trade-offs
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      description: What observable result would show that the improvement works?
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Platform, accessibility, privacy or compatibility considerations

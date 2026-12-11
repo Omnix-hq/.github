@@ -1,0 +1,35 @@
+name: Documentation or accessibility feedback
+description: Report unclear documentation, broken links or accessibility barriers.
+title: "[Feedback]: "
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feedback category
+      options:
+        - Documentation
+        - Accessibility
+        - Other usability feedback
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Product, documentation link or affected screen
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is unclear or difficult to use?
+      description: Include relevant steps and the platform or assistive technology if applicable. No personal or medical details are needed.
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: Suggested improvement
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Optional redacted examples

@@ -1,0 +1,53 @@
+name: Bug report
+description: Report reproducible unexpected behavior in an Omnix project.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues first. Do not report vulnerabilities here; follow the security policy linked in the template chooser. Use synthetic data and redact secrets, pairing links and private output.
+  - type: input
+    id: version
+    attributes:
+      label: Product and version or commit
+      placeholder: "Omnix CLI vX.Y.Z / commit SHA"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: "OS/version, device or terminal, and relevant host version if paired."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the smallest safe reproducible example and prerequisites.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Additional context and redacted evidence
+      description: Include relevant logs, screenshots, frequency or workarounds, if available.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched for existing issues and removed private information from this report.
+          required: true
