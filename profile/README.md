@@ -26,7 +26,7 @@ We are building an ecosystem of tools that can be useful on their own and work t
 | :--- | :--- | :--- |
 | **Omnix** | A hosted engineering workspace for documents, discussions, decisions, tasks, and source-aware AI assistance. | [Open workspace](https://www.omni-x.co.in/) |
 | **Omnix App** | A cross-platform workspace client, with mobile access to paired Omux terminals. | [Repository](https://github.com/bibek200620/Omnix-App) · [Downloads](https://github.com/bibek200620/Omnix-App/releases) |
-| **Omnix CLI** | AI-assisted engineering workflows for architecture, planning, artifact generation, and quality review from your terminal. | [Repository](https://github.com/bibek200620/Omnix-CLI) · [Downloads](https://github.com/bibek200620/Omnix-CLI/releases) |
+| **Omnix CLI** | AI-assisted engineering workflows for architecture, planning, artifact generation, and quality review from your terminal. | [Repository](https://github.com/Omnix-hq/Omnix-CLI) · [Downloads](https://github.com/Omnix-hq/Omnix-CLI/releases) |
 | **Omux** | A terminal workspace for split panes, local web previews, editing, persistent shell sessions, and paired mobile access. | [Repository](https://github.com/bibek200620/omux) · [Downloads](https://github.com/bibek200620/omux/releases) |
 
 ### Omnix App — your engineering workspace, across devices
@@ -42,12 +42,12 @@ Explore team knowledge, ask questions with linked evidence when available, and k
 ### Omnix CLI — from software goals to engineering artifacts
 
 <p align="center">
-  <a href="https://github.com/bibek200620/Omnix-CLI"><img src="https://raw.githubusercontent.com/bibek200620/Omnix-CLI/main/docs/assets/omnix-welcome.png" width="720" alt="Omnix CLI welcome screen in a local workspace" /></a>
+  <a href="https://github.com/Omnix-hq/Omnix-CLI"><img src="https://raw.githubusercontent.com/Omnix-hq/Omnix-CLI/main/docs/assets/omnix-welcome.png" width="720" alt="Omnix CLI welcome screen in a local workspace" /></a>
 </p>
 
 Plan architecture, organize tasks, generate artifacts and inspect quality reports. Review generated work before applying it to your project. Local workspace setup can be explored before configuring a model provider; AI-backed commands require suitable provider credentials.
 
-[Installation and quickstart](https://github.com/bibek200620/Omnix-CLI#install) · [Releases](https://github.com/bibek200620/Omnix-CLI/releases) · [Contribute](https://github.com/bibek200620/Omnix-CLI/blob/main/CONTRIBUTING.md)
+[Installation and quickstart](https://github.com/Omnix-hq/Omnix-CLI#install) · [Releases](https://github.com/Omnix-hq/Omnix-CLI/releases) · [Contribute](https://github.com/Omnix-hq/Omnix-CLI/blob/main/CONTRIBUTING.md)
 
 ### Omux — keep your terminal and workspace connected
 
@@ -75,7 +75,7 @@ We welcome thoughtful contributions, documentation improvements, reproducible bu
 | Project | Report an issue | Contribution guide | Private security reporting |
 | :--- | :--- | :--- | :--- |
 | Omnix App | [Issues](https://github.com/bibek200620/Omnix-App/issues) | [Guide](https://github.com/bibek200620/Omnix-App/blob/main/CONTRIBUTING.md) | [Policy](https://github.com/bibek200620/Omnix-App/blob/main/SECURITY.md) |
-| Omnix CLI | [Issues](https://github.com/bibek200620/Omnix-CLI/issues) | [Guide](https://github.com/bibek200620/Omnix-CLI/blob/main/CONTRIBUTING.md) | [Policy](https://github.com/bibek200620/Omnix-CLI/blob/main/SECURITY.md) |
+| Omnix CLI | [Issues](https://github.com/Omnix-hq/Omnix-CLI/issues) | [Guide](https://github.com/Omnix-hq/Omnix-CLI/blob/main/CONTRIBUTING.md) | [Policy](https://github.com/Omnix-hq/Omnix-CLI/blob/main/SECURITY.md) |
 | Omux | [Issues](https://github.com/bibek200620/omux/issues) | [Guide](https://github.com/bibek200620/omux/blob/main/CONTRIBUTING.md) | [Policy](https://github.com/bibek200620/omux/blob/main/SECURITY.md) |
 
 For questions about Omux, visit its [community discussions](https://github.com/bibek200620/omux/discussions). Please report security vulnerabilities privately using the relevant project's security policy, rather than opening a public issue.

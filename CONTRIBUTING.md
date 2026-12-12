@@ -2,14 +2,14 @@
 
 Thank you for helping build a more connected engineering workflow. Contributions of all sizes are welcome: documentation, reproducible bug reports, accessibility improvements, tests, and focused code changes.
 
-These are shared defaults for repositories owned by Omnix-hq. Follow the target repository's own instructions where they differ. The existing public products are still hosted under their current owners.
+These are shared defaults for repositories owned by Omnix-hq. Follow the target repository's own instructions where they differ. Omnix CLI is hosted by Omnix-hq; Omnix App and Omux remain under their existing owner.
 
 ## Choose a project
 
 | Project | Issues | Development guide |
 | --- | --- | --- |
 | Omnix App | [Issues](https://github.com/bibek200620/Omnix-App/issues) | [Contributing](https://github.com/bibek200620/Omnix-App/blob/main/CONTRIBUTING.md) |
-| Omnix CLI | [Issues](https://github.com/bibek200620/Omnix-CLI/issues) | [Contributing](https://github.com/bibek200620/Omnix-CLI/blob/main/CONTRIBUTING.md) |
+| Omnix CLI | [Issues](https://github.com/Omnix-hq/Omnix-CLI/issues) | [Contributing](https://github.com/Omnix-hq/Omnix-CLI/blob/main/CONTRIBUTING.md) |
 | Omux | [Issues](https://github.com/bibek200620/omux/issues) | [Contributing](https://github.com/bibek200620/omux/blob/main/CONTRIBUTING.md) |
 
 For the hosted Omnix workspace, use [the official website](https://www.omni-x.co.in/) or the routes in [Support](SUPPORT.md). Do not assume that private repositories are open for contributions.

@@ -7,7 +7,7 @@ Thank you for helping keep Omnix and its users safe. Please report suspected vul
 | Product | Private reporting guidance |
 | --- | --- |
 | Omnix App | [Security policy](https://github.com/bibek200620/Omnix-App/blob/main/SECURITY.md) · [Security advisories](https://github.com/bibek200620/Omnix-App/security/advisories) |
-| Omnix CLI | [Security policy](https://github.com/bibek200620/Omnix-CLI/blob/main/SECURITY.md) · [Private report](https://github.com/bibek200620/Omnix-CLI/security/advisories/new) |
+| Omnix CLI | [Security policy](https://github.com/Omnix-hq/Omnix-CLI/blob/main/SECURITY.md) · [Private report](https://github.com/Omnix-hq/Omnix-CLI/security/advisories/new) |
 | Omux | [Security policy](https://github.com/bibek200620/omux/blob/main/SECURITY.md) · [Private report](https://github.com/bibek200620/omux/security/advisories/new) |
 | Hosted Omnix or organization-wide concern | Request a private reporting channel through the [official founder contact](mailto:founder@omni-x.co.in). Do not include exploit details or secrets in the initial request. |
 
