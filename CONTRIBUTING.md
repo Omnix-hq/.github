@@ -8,7 +8,7 @@ These are shared defaults for repositories owned by Omnix-hq. Follow the target 
 
 | Project | Issues | Development guide |
 | --- | --- | --- |
-| Omnix App | [Issues](https://github.com/bibek200620/Omnix-App/issues) | [Contributing](https://github.com/bibek200620/Omnix-App/blob/main/CONTRIBUTING.md) |
+| Omnix App | [Issues](https://github.com/Omnix-hq/Omnix-App/issues) | [Contributing](https://github.com/Omnix-hq/Omnix-App/blob/main/CONTRIBUTING.md) |
 | Omnix CLI | [Issues](https://github.com/Omnix-hq/Omnix-CLI/issues) | [Contributing](https://github.com/Omnix-hq/Omnix-CLI/blob/main/CONTRIBUTING.md) |
 | Omux | [Issues](https://github.com/Omnix-hq/omux/issues) | [Contributing](https://github.com/Omnix-hq/omux/blob/main/CONTRIBUTING.md) |
 

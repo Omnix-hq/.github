@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.omni-x.co.in/">
-    <img src="https://raw.githubusercontent.com/bibek200620/Omnix-App/main/src-tauri/icons/128x128.png" width="96" alt="Omnix blue logo" />
+    <img src="https://raw.githubusercontent.com/Omnix-hq/Omnix-App/main/src-tauri/icons/128x128.png" width="96" alt="Omnix blue logo" />
   </a>
   <h1>Omnix</h1>
   <p><strong>Connected developer tools. AI-powered workspaces.</strong></p>
@@ -25,19 +25,19 @@ We are building an ecosystem of tools that can be useful on their own and work t
 | Product | What it does | Get started |
 | :--- | :--- | :--- |
 | **Omnix** | A hosted engineering workspace for documents, discussions, decisions, tasks, and source-aware AI assistance. | [Open workspace](https://www.omni-x.co.in/) |
-| **Omnix App** | A cross-platform workspace client, with mobile access to paired Omux terminals. | [Repository](https://github.com/bibek200620/Omnix-App) · [Downloads](https://github.com/bibek200620/Omnix-App/releases) |
+| **Omnix App** | A cross-platform workspace client with Windows x64, macOS Apple Silicon and Android preview downloads, plus mobile access to paired Omux terminals. | [Repository](https://github.com/Omnix-hq/Omnix-App) · [Downloads](https://github.com/Omnix-hq/Omnix-App/releases) |
 | **Omnix CLI** | AI-assisted engineering workflows for architecture, planning, artifact generation, and quality review from your terminal. | [Repository](https://github.com/Omnix-hq/Omnix-CLI) · [Downloads](https://github.com/Omnix-hq/Omnix-CLI/releases) |
 | **Omux** | A terminal workspace for split panes, local web previews, editing, persistent shell sessions, and paired mobile access. | [Repository](https://github.com/Omnix-hq/omux) · [Downloads](https://github.com/Omnix-hq/omux/releases) |
 
 ### Omnix App — your engineering workspace, across devices
 
 <p align="center">
-  <a href="https://github.com/bibek200620/Omnix-App"><img src="https://raw.githubusercontent.com/bibek200620/Omnix-App/main/docs/screenshots/desktop-home.png" width="720" alt="Omnix App desktop workspace with recent work and chat composer" /></a>
+  <a href="https://github.com/Omnix-hq/Omnix-App"><img src="https://raw.githubusercontent.com/Omnix-hq/Omnix-App/main/docs/screenshots/desktop-home.png" width="720" alt="Omnix App desktop workspace with recent work and chat composer" /></a>
 </p>
 
 Explore team knowledge, ask questions with linked evidence when available, and keep track of decisions and tasks. The mobile app can also connect to Omux sessions on a paired Mac.
 
-[Read the documentation](https://github.com/bibek200620/Omnix-App#readme) · [Latest available packages](https://github.com/bibek200620/Omnix-App/releases) · [Contribute](https://github.com/bibek200620/Omnix-App/blob/main/CONTRIBUTING.md)
+[Read the documentation](https://github.com/Omnix-hq/Omnix-App#readme) · [Latest available packages](https://github.com/Omnix-hq/Omnix-App/releases) · [Contribute](https://github.com/Omnix-hq/Omnix-App/blob/main/CONTRIBUTING.md)
 
 ### Omnix CLI — from software goals to engineering artifacts
 
@@ -74,7 +74,7 @@ We welcome thoughtful contributions, documentation improvements, reproducible bu
 
 | Project | Report an issue | Contribution guide | Private security reporting |
 | :--- | :--- | :--- | :--- |
-| Omnix App | [Issues](https://github.com/bibek200620/Omnix-App/issues) | [Guide](https://github.com/bibek200620/Omnix-App/blob/main/CONTRIBUTING.md) | [Policy](https://github.com/bibek200620/Omnix-App/blob/main/SECURITY.md) |
+| Omnix App | [Issues](https://github.com/Omnix-hq/Omnix-App/issues) | [Guide](https://github.com/Omnix-hq/Omnix-App/blob/main/CONTRIBUTING.md) | [Policy](https://github.com/Omnix-hq/Omnix-App/blob/main/SECURITY.md) |
 | Omnix CLI | [Issues](https://github.com/Omnix-hq/Omnix-CLI/issues) | [Guide](https://github.com/Omnix-hq/Omnix-CLI/blob/main/CONTRIBUTING.md) | [Policy](https://github.com/Omnix-hq/Omnix-CLI/blob/main/SECURITY.md) |
 | Omux | [Issues](https://github.com/Omnix-hq/omux/issues) | [Guide](https://github.com/Omnix-hq/omux/blob/main/CONTRIBUTING.md) | [Policy](https://github.com/Omnix-hq/omux/blob/main/SECURITY.md) |
 
