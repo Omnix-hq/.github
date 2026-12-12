@@ -27,7 +27,7 @@ We are building an ecosystem of tools that can be useful on their own and work t
 | **Omnix** | A hosted engineering workspace for documents, discussions, decisions, tasks, and source-aware AI assistance. | [Open workspace](https://www.omni-x.co.in/) |
 | **Omnix App** | A cross-platform workspace client, with mobile access to paired Omux terminals. | [Repository](https://github.com/bibek200620/Omnix-App) · [Downloads](https://github.com/bibek200620/Omnix-App/releases) |
 | **Omnix CLI** | AI-assisted engineering workflows for architecture, planning, artifact generation, and quality review from your terminal. | [Repository](https://github.com/Omnix-hq/Omnix-CLI) · [Downloads](https://github.com/Omnix-hq/Omnix-CLI/releases) |
-| **Omux** | A terminal workspace for split panes, local web previews, editing, persistent shell sessions, and paired mobile access. | [Repository](https://github.com/bibek200620/omux) · [Downloads](https://github.com/bibek200620/omux/releases) |
+| **Omux** | A terminal workspace for split panes, local web previews, editing, persistent shell sessions, and paired mobile access. | [Repository](https://github.com/Omnix-hq/omux) · [Downloads](https://github.com/Omnix-hq/omux/releases) |
 
 ### Omnix App — your engineering workspace, across devices
 
@@ -52,12 +52,12 @@ Plan architecture, organize tasks, generate artifacts and inspect quality report
 ### Omux — keep your terminal and workspace connected
 
 <p align="center">
-  <a href="https://github.com/bibek200620/omux"><img src="https://raw.githubusercontent.com/bibek200620/omux/main/docs/screenshots/macos-workspace.jpg" width="720" alt="Omux terminal next to a local web application preview on macOS" /></a>
+  <a href="https://github.com/Omnix-hq/omux"><img src="https://raw.githubusercontent.com/Omnix-hq/omux/main/docs/screenshots/macos-workspace.jpg" width="720" alt="Omux terminal next to a local web application preview on macOS" /></a>
 </p>
 
 Bring terminal panes, browser previews, and files into a single workspace. On macOS, reconnect to a live shell after reopening the app, or reach a paired terminal from a compatible phone when the Mac remains reachable and available.
 
-[User guide](https://github.com/bibek200620/omux/blob/main/docs/user-guide.md) · [Releases](https://github.com/bibek200620/omux/releases) · [Contribute](https://github.com/bibek200620/omux/blob/main/CONTRIBUTING.md)
+[User guide](https://github.com/Omnix-hq/omux/blob/main/docs/user-guide.md) · [Releases](https://github.com/Omnix-hq/omux/releases) · [Contribute](https://github.com/Omnix-hq/omux/blob/main/CONTRIBUTING.md)
 
 ## How the tools connect
 
@@ -76,9 +76,9 @@ We welcome thoughtful contributions, documentation improvements, reproducible bu
 | :--- | :--- | :--- | :--- |
 | Omnix App | [Issues](https://github.com/bibek200620/Omnix-App/issues) | [Guide](https://github.com/bibek200620/Omnix-App/blob/main/CONTRIBUTING.md) | [Policy](https://github.com/bibek200620/Omnix-App/blob/main/SECURITY.md) |
 | Omnix CLI | [Issues](https://github.com/Omnix-hq/Omnix-CLI/issues) | [Guide](https://github.com/Omnix-hq/Omnix-CLI/blob/main/CONTRIBUTING.md) | [Policy](https://github.com/Omnix-hq/Omnix-CLI/blob/main/SECURITY.md) |
-| Omux | [Issues](https://github.com/bibek200620/omux/issues) | [Guide](https://github.com/bibek200620/omux/blob/main/CONTRIBUTING.md) | [Policy](https://github.com/bibek200620/omux/blob/main/SECURITY.md) |
+| Omux | [Issues](https://github.com/Omnix-hq/omux/issues) | [Guide](https://github.com/Omnix-hq/omux/blob/main/CONTRIBUTING.md) | [Policy](https://github.com/Omnix-hq/omux/blob/main/SECURITY.md) |
 
-For questions about Omux, visit its [community discussions](https://github.com/bibek200620/omux/discussions). Please report security vulnerabilities privately using the relevant project's security policy, rather than opening a public issue.
+For questions about Omux, visit its [community discussions](https://github.com/Omnix-hq/omux/discussions). Please report security vulnerabilities privately using the relevant project's security policy, rather than opening a public issue.
 
 The three public product repositories are MIT-licensed; bundled assets and third-party dependencies may have separate terms. The hosted Omnix workspace is not represented here as open-source software.
 

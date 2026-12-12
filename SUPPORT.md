@@ -6,7 +6,7 @@ Use the channel that matches your question. Omnix CLI is hosted by Omnix-hq; Omn
 | --- | --- | --- |
 | Omnix App | [README](https://github.com/bibek200620/Omnix-App#readme) · [Releases](https://github.com/bibek200620/Omnix-App/releases) | [Issues](https://github.com/bibek200620/Omnix-App/issues) |
 | Omnix CLI | [README](https://github.com/Omnix-hq/Omnix-CLI#readme) · [Releases](https://github.com/Omnix-hq/Omnix-CLI/releases) | [Issues](https://github.com/Omnix-hq/Omnix-CLI/issues) |
-| Omux | [User guide](https://github.com/bibek200620/omux/blob/main/docs/user-guide.md) · [Releases](https://github.com/bibek200620/omux/releases) | [Issues](https://github.com/bibek200620/omux/issues) · [Q&A](https://github.com/bibek200620/omux/discussions/14) |
+| Omux | [User guide](https://github.com/Omnix-hq/omux/blob/main/docs/user-guide.md) · [Releases](https://github.com/Omnix-hq/omux/releases) | [Issues](https://github.com/Omnix-hq/omux/issues) · [Q&A](https://github.com/Omnix-hq/omux/discussions/14) |
 | Hosted Omnix | [Official website](https://www.omni-x.co.in/) | [Founder contact](mailto:founder@omni-x.co.in) for a private contact route |
 
 ## Before opening an issue
